@@ -32,7 +32,7 @@ code { font: .9em Consolas, monospace; }
 <li>The IP addresses you exclude, with their descriptions.</li>
 <li>Whether the token must be forgotten when the browser closes.</li>
 </ul>
-<p>The browser keeps this on your device and does not sync it. <strong>The API token is not encrypted on disk.</strong> Someone with access to your computer account could read it. Turn on the &quot;Forget the token&quot; option to keep the token in memory only.</p>
+<p>The browser keeps this on your device and does not sync it. <strong>The API token is not encrypted on disk.</strong> Someone with access to your computer account could read it. Turn on the &quot;Forget the token&quot; option to keep the token in memory only. The options page never shows the full token again, only its start and its last 4 characters.</p>
 <h2>What the extension reads from web pages</h2>
 <p>Only the text you selected, and only when you choose one of your lists in the extension's right-click menu. The text stays in memory until the extension's window has opened. It is sent to Cloudflare only if it is an IP address or range and you confirm. The extension has no access to the rest of the page or to your browsing history.</p>
 <h2>What the extension sends, and where</h2>
@@ -46,7 +46,7 @@ code { font: .9em Consolas, monospace; }
 <h2>Limited Use</h2>
 <p>The use of information received by this extension adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. The data is used only to add, show and remove IPs in your Cloudflare lists. It is never sold, never used for advertising or credit decisions, and never read by the developer.</p>
 <h2>Deleting your data</h2>
-<p>Removing the extension from your browser deletes everything it stored. IPs that you added stay in your Cloudflare lists until you remove them. You can revoke the API token at any time in the Cloudflare dashboard.</p>
+<p>Removing the extension from your browser deletes everything it stored. IPs that you added stay in your Cloudflare lists until you remove them. &quot;Remove saved token&quot; in the options deletes only the token. A deleted token, or one that you choose to forget later, can stay in the files of the browser for a while. To make sure that nobody can use it, delete the token in the Cloudflare dashboard. You can do that at any time.</p>
 <h2>Changes and contact</h2>
 <p>Changes to this policy are published on this page, with a new date. For questions, use the Support tab on the extension's page in the store where you installed it. Never include your API token in a message.</p>
 </body>
